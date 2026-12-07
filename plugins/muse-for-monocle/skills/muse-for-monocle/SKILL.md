@@ -11,6 +11,10 @@ it refuses to do, into a sealed, hash-chained Receipt Journal. This plugin
 connects your Muse session to that journal so you can check the record
 yourself, in plain language, without opening the app.
 
+## Status
+
+This plugin package is bench-pending and not certified.
+
 ## What you can ask
 
 - "Verify this journal export." — full recomputation of every receipt
