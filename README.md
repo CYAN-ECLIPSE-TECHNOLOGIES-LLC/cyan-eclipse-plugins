@@ -37,6 +37,7 @@ Start a fresh Muse Code session if a newly installed plugin does not appear.
 | `cyan-eclipse-bazaar` | Registers the Eclipse Bazaar MCP server (a catalog of tested MCP servers and AI tools) locally via `uvx eclipse-bazaar@0.1.1`, plus a skill for querying the catalog. Requires `uv` on your PATH. |
 | `cyan-eclipse-calendar` | Companion for the Cyan Eclipse AI calendar app ("AI Assistant Inside"): explains invite triage by plain-language rules, sealed decision receipts, and the sample-data demo. Skills only — the phone app itself is distributed through Apple TestFlight / App Store, not here. |
 | `muse-for-monocle` | The Muse companion for Cyan Eclipse Monocle: verify sealed Receipt Journal chains, inspect derived mandate and wall state, and read journal exports — read-only, from inside your Muse session. Local stdio server (Python 3.10+, standard library only): no account, no credential, no network code. The plugin package is bench-pending and not certified; see the plugin README for its full status. |
+| `white-report` | The White Report — AI×crypto/finance news, market snapshot, graded prediction scoreboard, and Follow That Money ownership/stake data, as a free keyless MCP. Registers the hosted White Report MCP server as a remote streamable-HTTP server: no account, no credential, nothing runs locally. |
 
 ## Notes
 

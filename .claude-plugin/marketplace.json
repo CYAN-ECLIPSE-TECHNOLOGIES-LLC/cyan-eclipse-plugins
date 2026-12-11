@@ -1,1 +1,89 @@
-{"metadata":{"description":"Cyan Eclipse plugins for Muse Code: tested MCP servers and product companions. Provenance. Governance. Proof."},"name":"cyan-eclipse","owner":{"email":"info@cetech.ai","name":"Cyan Eclipse Technologies LLC"},"plugins":[{"author":{"name":"Cyan Eclipse Technologies LLC"},"description":"Browse and query the Eclipse Bazaar catalog of tested MCP servers from inside Muse Code.","homepage":"https://cetech.ai","keywords":["mcp","marketplace","catalog","ai-tools","cyan-eclipse"],"license":"MIT","name":"cyan-eclipse-bazaar","source":"./plugins/cyan-eclipse-bazaar","version":"0.1.0"},{"author":{"name":"Cyan Eclipse Technologies LLC"},"description":"Companion for the Cyan Eclipse AI calendar app: how invite triage, plain-language rules, and sealed decision receipts work, with a sample-data demo guide.","homepage":"https://cetech.ai","keywords":["calendar","productivity","invites","cyan-eclipse"],"license":"MIT","name":"cyan-eclipse-calendar","source":"./plugins/cyan-eclipse-calendar","version":"0.1.0"},{"author":{"name":"Cyan Eclipse Technologies LLC"},"description":"The Muse companion for Cyan Eclipse Monocle: verify sealed Receipt Journal chains, inspect derived mandate and wall state, and read journal exports — read-only, from inside your Muse session. This plugin package is bench-pending and not certified.","homepage":"https://cetech.ai","keywords":["monocle","receipts","audit","verification","mandates","mcp","cyan-eclipse"],"license":"MIT","name":"muse-for-monocle","source":"./plugins/muse-for-monocle","version":"0.1.0"}]}
+{
+  "metadata": {
+    "description": "Cyan Eclipse plugins for Muse Code: tested MCP servers and product companions. Provenance. Governance. Proof."
+  },
+  "name": "cyan-eclipse",
+  "owner": {
+    "email": "info@cetech.ai",
+    "name": "Cyan Eclipse Technologies LLC"
+  },
+  "plugins": [
+    {
+      "author": {
+        "name": "Cyan Eclipse Technologies LLC"
+      },
+      "description": "Browse and query the Eclipse Bazaar catalog of tested MCP servers from inside Muse Code.",
+      "homepage": "https://cetech.ai",
+      "keywords": [
+        "mcp",
+        "marketplace",
+        "catalog",
+        "ai-tools",
+        "cyan-eclipse"
+      ],
+      "license": "MIT",
+      "name": "cyan-eclipse-bazaar",
+      "source": "./plugins/cyan-eclipse-bazaar",
+      "version": "0.1.0"
+    },
+    {
+      "author": {
+        "name": "Cyan Eclipse Technologies LLC"
+      },
+      "description": "Companion for the Cyan Eclipse AI calendar app: how invite triage, plain-language rules, and sealed decision receipts work, with a sample-data demo guide.",
+      "homepage": "https://cetech.ai",
+      "keywords": [
+        "calendar",
+        "productivity",
+        "invites",
+        "cyan-eclipse"
+      ],
+      "license": "MIT",
+      "name": "cyan-eclipse-calendar",
+      "source": "./plugins/cyan-eclipse-calendar",
+      "version": "0.1.0"
+    },
+    {
+      "author": {
+        "name": "Cyan Eclipse Technologies LLC"
+      },
+      "description": "The Muse companion for Cyan Eclipse Monocle: verify sealed Receipt Journal chains, inspect derived mandate and wall state, and read journal exports — read-only, from inside your Muse session. This plugin package is bench-pending and not certified.",
+      "homepage": "https://cetech.ai",
+      "keywords": [
+        "monocle",
+        "receipts",
+        "audit",
+        "verification",
+        "mandates",
+        "mcp",
+        "cyan-eclipse"
+      ],
+      "license": "MIT",
+      "name": "muse-for-monocle",
+      "source": "./plugins/muse-for-monocle",
+      "version": "0.1.0"
+    },
+    {
+      "author": {
+        "name": "Cyan Eclipse Technologies LLC"
+      },
+      "description": "The White Report — AI×crypto/finance news, market snapshot, graded prediction scoreboard, and Follow That Money ownership/stake data, as a free keyless MCP.",
+      "homepage": "https://thewhitereport.com",
+      "keywords": [
+        "white-report",
+        "news",
+        "finance",
+        "crypto",
+        "follow-that-money",
+        "market",
+        "scoreboard",
+        "mcp",
+        "cyan-eclipse"
+      ],
+      "license": "MIT",
+      "name": "white-report",
+      "source": "./plugins/white-report",
+      "version": "0.3.0"
+    }
+  ]
+}
